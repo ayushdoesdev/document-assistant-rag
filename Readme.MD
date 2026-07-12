@@ -4,7 +4,7 @@
 
 ### Demo Home Page
 
-![Demo Home Page](./demo%20home-page.png)
+![Demo Home Page](./home-page.png)
 
 rag-fastapi-pinecone/
 │
