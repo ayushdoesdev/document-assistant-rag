@@ -6,6 +6,7 @@
 
 ![Demo Home Page](./home-page.png)
 
+```text
 rag-fastapi-pinecone/
 │
 ├── app/
@@ -15,11 +16,11 @@ rag-fastapi-pinecone/
 │   ├── api.py
 │   └── main.py
 │
-│
 ├── requirements.txt
 ├── .env
 ├── Dockerfile
 └── README.md
+```
 
 # 🚀 Running the RAG Application
 
