@@ -17,3 +17,5 @@ python-dotenv
 pypdf
 
 python-multipart
+
+pydantic==1.10.13
