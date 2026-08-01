@@ -94,3 +94,12 @@ async def upload_document(file: UploadFile = File(...)):
 @app.get("/health")
 def health_check():
     return {"status": "healthy"}
+
+from pydantic import BaseModel, validator
+
+class User(BaseModel):
+    name: str
+
+    @validator("name")
+    def validate_name(cls, value):
+        return value
