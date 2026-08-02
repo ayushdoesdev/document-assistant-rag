@@ -19,3 +19,5 @@ pypdf
 python-multipart
 
 pydantic==1.10.13
+
+numpy==1.26.4
